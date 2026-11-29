@@ -2,110 +2,6 @@
   "copyright": "Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt",
   "dates": [
     {
-      "date": "2026-10-14",
-      "events": [],
-      "games": [
-        {
-          "calendarEventID": "14-849811-2026-10-14",
-          "content": {
-            "link": "/api/v1/game/849811/content"
-          },
-          "dayNight": "day",
-          "description": "NLCS Game 3",
-          "doubleHeader": "N",
-          "gameDate": "2026-10-15T00:00:00Z",
-          "gameGuid": "5973b553-2646-4ebe-adfc-e236586c95c2",
-          "gameNumber": 1,
-          "gamePk": 849811,
-          "gameType": "L",
-          "gamedayType": "P",
-          "gamesInSeries": 7,
-          "ifNecessary": "N",
-          "ifNecessaryDescription": "Normal Game",
-          "inningBreakLength": 175,
-          "isTie": false,
-          "link": "/api/v1.1/game/849811/feed/live",
-          "officialDate": "2026-10-14",
-          "publicFacing": true,
-          "recordSource": "S",
-          "reverseHomeAwayStatus": false,
-          "scheduledInnings": 9,
-          "season": "2026",
-          "seasonDisplay": "2026",
-          "seriesDescription": "NL Championship Series",
-          "seriesGameNumber": 3,
-          "status": {
-            "abstractGameCode": "F",
-            "abstractGameState": "Final",
-            "codedGameState": "F",
-            "detailedState": "Final",
-            "startTimeTBD": false,
-            "statusCode": "F"
-          },
-          "teams": {
-            "away": {
-              "isWinner": true,
-              "leagueRecord": {
-                "losses": 0,
-                "pct": "1.000",
-                "ties": 0,
-                "wins": 3
-              },
-              "probablePitcher": {
-                "fullName": "Robert Gasser",
-                "id": 688107,
-                "link": "/api/v1/people/688107",
-                "nameSlug": "robert-gasser-688107"
-              },
-              "score": 6,
-              "seriesNumber": 2,
-              "splitSquad": false,
-              "team": {
-                "id": 158,
-                "link": "/api/v1/teams/158",
-                "name": "Milwaukee Brewers"
-              }
-            },
-            "home": {
-              "isWinner": false,
-              "leagueRecord": {
-                "losses": 3,
-                "pct": ".000",
-                "ties": 0,
-                "wins": 0
-              },
-              "probablePitcher": {
-                "fullName": "Blake Snell",
-                "id": 605483,
-                "link": "/api/v1/people/605483",
-                "nameSlug": "blake-snell-605483"
-              },
-              "score": 2,
-              "seriesNumber": 2,
-              "splitSquad": false,
-              "team": {
-                "id": 119,
-                "link": "/api/v1/teams/119",
-                "name": "Los Angeles Dodgers"
-              }
-            }
-          },
-          "tiebreaker": "N",
-          "venue": {
-            "active": true,
-            "id": 22,
-            "link": "/api/v1/venues/22",
-            "name": "UNIQLO Field at Dodger Stadium",
-            "season": "2026"
-          }
-        }
-      ],
-      "totalEvents": 0,
-      "totalGames": 1,
-      "totalGamesInProgress": 0,
-      "totalItems": 1
-    },
-    {
       "date": "2026-10-15",
       "events": [],
       "games": [
@@ -1241,7 +1137,7 @@
     }
   ],
   "totalEvents": 0,
-  "totalGames": 12,
+  "totalGames": 11,
   "totalGamesInProgress": 0,
-  "totalItems": 12
+  "totalItems": 11
 }
