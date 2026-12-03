@@ -2,110 +2,6 @@
   "copyright": "Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt",
   "dates": [
     {
-      "date": "2026-10-17",
-      "events": [],
-      "games": [
-        {
-          "calendarEventID": "14-849816-2026-10-17",
-          "content": {
-            "link": "/api/v1/game/849816/content"
-          },
-          "dayNight": "night",
-          "description": "ALCS Game 4",
-          "doubleHeader": "N",
-          "gameDate": "2026-10-18T00:08:00Z",
-          "gameGuid": "45efc00d-f45f-4256-8ba7-efbe91a07ac5",
-          "gameNumber": 1,
-          "gamePk": 849816,
-          "gameType": "L",
-          "gamedayType": "P",
-          "gamesInSeries": 7,
-          "ifNecessary": "N",
-          "ifNecessaryDescription": "Normal Game",
-          "inningBreakLength": 175,
-          "isTie": false,
-          "link": "/api/v1.1/game/849816/feed/live",
-          "officialDate": "2026-10-17",
-          "publicFacing": true,
-          "recordSource": "S",
-          "reverseHomeAwayStatus": false,
-          "scheduledInnings": 9,
-          "season": "2026",
-          "seasonDisplay": "2026",
-          "seriesDescription": "AL Championship Series",
-          "seriesGameNumber": 4,
-          "status": {
-            "abstractGameCode": "F",
-            "abstractGameState": "Final",
-            "codedGameState": "F",
-            "detailedState": "Final",
-            "startTimeTBD": false,
-            "statusCode": "F"
-          },
-          "teams": {
-            "away": {
-              "isWinner": true,
-              "leagueRecord": {
-                "losses": 2,
-                "pct": ".500",
-                "ties": 0,
-                "wins": 2
-              },
-              "probablePitcher": {
-                "fullName": "Nick Martinez",
-                "id": 607259,
-                "link": "/api/v1/people/607259",
-                "nameSlug": "nick-martinez-607259"
-              },
-              "score": 7,
-              "seriesNumber": 1,
-              "splitSquad": false,
-              "team": {
-                "id": 139,
-                "link": "/api/v1/teams/139",
-                "name": "Tampa Bay Rays"
-              }
-            },
-            "home": {
-              "isWinner": false,
-              "leagueRecord": {
-                "losses": 2,
-                "pct": ".500",
-                "ties": 0,
-                "wins": 2
-              },
-              "probablePitcher": {
-                "fullName": "Shawn Armstrong",
-                "id": 542888,
-                "link": "/api/v1/people/542888",
-                "nameSlug": "shawn-armstrong-542888"
-              },
-              "score": 3,
-              "seriesNumber": 1,
-              "splitSquad": false,
-              "team": {
-                "id": 114,
-                "link": "/api/v1/teams/114",
-                "name": "Cleveland Guardians"
-              }
-            }
-          },
-          "tiebreaker": "N",
-          "venue": {
-            "active": true,
-            "id": 5,
-            "link": "/api/v1/venues/5",
-            "name": "Progressive Field",
-            "season": "2026"
-          }
-        }
-      ],
-      "totalEvents": 0,
-      "totalGames": 1,
-      "totalGamesInProgress": 0,
-      "totalItems": 1
-    },
-    {
       "date": "2026-10-18",
       "events": [],
       "games": [
@@ -837,7 +733,7 @@
     }
   ],
   "totalEvents": 0,
-  "totalGames": 8,
+  "totalGames": 7,
   "totalGamesInProgress": 0,
-  "totalItems": 8
+  "totalItems": 7
 }
