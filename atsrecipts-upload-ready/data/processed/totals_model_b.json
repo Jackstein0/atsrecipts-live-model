@@ -1,12 +1,12 @@
 {
   "coefficients": [
     0.0,
-    0.17708109397905145,
+    0.34737737181618117,
     0.0,
     0.0,
-    -0.6620323398334066,
-    -0.175747370408039,
-    -0.24989919537994607,
+    -0.11187921624571431,
+    -0.32854180462464083,
+    0.0545170947115931,
     0.0,
     0.0,
     0.0
@@ -25,30 +25,30 @@
     "weather_boost"
   ],
   "feature_means": {
-    "bullpen_gap": 1.234,
-    "bullpen_pressure": -0.9340000000000004,
+    "bullpen_gap": 2.25,
+    "bullpen_pressure": 0.8499999999999996,
     "heat_boost": 0.0,
-    "offense_gap": -27.8,
+    "offense_gap": -47.2,
     "offense_stack": 0.0,
-    "park_boost": -0.8,
+    "park_boost": -1.25,
     "starter_gap": 0.0,
     "starter_pressure": 0.0,
     "weather_boost": 0.0,
     "wind_out_mph": 0.0
   },
   "feature_stds": {
-    "bullpen_gap": 1.679590426264689,
-    "bullpen_pressure": 1.391626386642622,
+    "bullpen_gap": 1.920286436967152,
+    "bullpen_pressure": 0.4330127018922193,
     "heat_boost": 1.0,
-    "offense_gap": 45.14758022308615,
+    "offense_gap": 38.78479083352133,
     "offense_stack": 1.0,
-    "park_boost": 1.4696938456699067,
+    "park_boost": 1.299038105676658,
     "starter_gap": 1.0,
     "starter_pressure": 1.0,
     "weather_boost": 1.0,
     "wind_out_mph": 1.0
   },
-  "intercept": -0.3,
-  "residual_std": 5.567388142542359,
+  "intercept": -1.25,
+  "residual_std": 3.7811656319064237,
   "ridge_alpha": 12.0
 }

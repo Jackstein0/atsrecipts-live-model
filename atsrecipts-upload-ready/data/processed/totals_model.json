@@ -1,12 +1,12 @@
 {
   "coefficients": [
-    0.16066502991369544,
-    -0.16066502991369516,
+    0.23993360524661145,
+    -0.23993360524661161,
     0.0,
     0.0,
-    -0.3720504904546874,
-    -0.2832722157480301,
-    -0.21698438889756183,
+    -0.16708229374945885,
+    0.2728667050339244,
+    -0.018382625711656525,
     0.0,
     0.0
   ],
@@ -22,28 +22,28 @@
     "wind_out_mph"
   ],
   "feature_means": {
-    "away_bullpen_xfip": 3.116,
+    "away_bullpen_xfip": 3.5,
     "away_sp_xfip": 4.2,
-    "away_wrc_plus": 113.9,
-    "home_bullpen_xfip": 4.35,
+    "away_wrc_plus": 123.60000000000001,
+    "home_bullpen_xfip": 5.75,
     "home_sp_xfip": 4.2,
-    "home_wrc_plus": 86.1,
-    "park_factor": 99.2,
+    "home_wrc_plus": 76.4,
+    "park_factor": 98.75,
     "temp_f": 70.0,
     "wind_out_mph": 0.0
   },
   "feature_stds": {
-    "away_bullpen_xfip": 0.7340463200643405,
+    "away_bullpen_xfip": 0.7905694150420949,
     "away_sp_xfip": 1.0,
-    "away_wrc_plus": 22.573790111543076,
-    "home_bullpen_xfip": 1.3564659966250536,
+    "away_wrc_plus": 19.392395416760667,
+    "home_bullpen_xfip": 1.14564392373896,
     "home_sp_xfip": 1.0,
-    "home_wrc_plus": 22.573790111543076,
-    "park_factor": 1.4696938456699067,
+    "home_wrc_plus": 19.392395416760664,
+    "park_factor": 1.299038105676658,
     "temp_f": 1.0,
     "wind_out_mph": 1.0
   },
-  "intercept": 7.4,
-  "residual_std": 4.3965235397136055,
+  "intercept": 8.0,
+  "residual_std": 3.5182230486094777,
   "ridge_alpha": 10.0
 }
