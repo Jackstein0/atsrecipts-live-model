@@ -1,11 +1,11 @@
 {
   "coefficients": [
-    -0.11111111111111109,
-    0.11111111111111113,
     0.0,
     0.0,
-    0.1111111111111111,
-    0.1111111111111111,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0
@@ -22,28 +22,28 @@
     "wind_out_mph"
   ],
   "feature_means": {
-    "away_bullpen_xfip": 4.25,
+    "away_bullpen_xfip": 4.5,
     "away_sp_xfip": 4.2,
-    "away_wrc_plus": 92.85,
-    "home_bullpen_xfip": 3.75,
+    "away_wrc_plus": 100.0,
+    "home_bullpen_xfip": 4.5,
     "home_sp_xfip": 4.2,
-    "home_wrc_plus": 107.15,
+    "home_wrc_plus": 100.0,
     "park_factor": 98.0,
     "temp_f": 70.0,
     "wind_out_mph": 0.0
   },
   "feature_stds": {
-    "away_bullpen_xfip": 0.25,
+    "away_bullpen_xfip": 1.0,
     "away_sp_xfip": 1.0,
-    "away_wrc_plus": 7.149999999999999,
-    "home_bullpen_xfip": 0.75,
+    "away_wrc_plus": 1.0,
+    "home_bullpen_xfip": 1.0,
     "home_sp_xfip": 1.0,
-    "home_wrc_plus": 7.149999999999999,
+    "home_wrc_plus": 1.0,
     "park_factor": 1.0,
     "temp_f": 1.0,
     "wind_out_mph": 1.0
   },
-  "intercept": 6.0,
-  "residual_std": 0.7856742013183865,
+  "intercept": 5.0,
+  "residual_std": 0.0,
   "ridge_alpha": 10.0
 }

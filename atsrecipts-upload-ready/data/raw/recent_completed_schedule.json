@@ -2,110 +2,6 @@
   "copyright": "Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt",
   "dates": [
     {
-      "date": "2026-10-27",
-      "events": [],
-      "games": [
-        {
-          "calendarEventID": "14-849803-2026-10-27",
-          "content": {
-            "link": "/api/v1/game/849803/content"
-          },
-          "dayNight": "night",
-          "description": "World Series Game 4",
-          "doubleHeader": "N",
-          "gameDate": "2026-10-28T00:00:00Z",
-          "gameGuid": "b482fca8-e258-4f17-85d5-87bfdd9614fd",
-          "gameNumber": 1,
-          "gamePk": 849803,
-          "gameType": "W",
-          "gamedayType": "P",
-          "gamesInSeries": 7,
-          "ifNecessary": "N",
-          "ifNecessaryDescription": "Normal Game",
-          "inningBreakLength": 175,
-          "isTie": false,
-          "link": "/api/v1.1/game/849803/feed/live",
-          "officialDate": "2026-10-27",
-          "publicFacing": true,
-          "recordSource": "S",
-          "reverseHomeAwayStatus": false,
-          "scheduledInnings": 9,
-          "season": "2026",
-          "seasonDisplay": "2026",
-          "seriesDescription": "World Series",
-          "seriesGameNumber": 4,
-          "status": {
-            "abstractGameCode": "F",
-            "abstractGameState": "Final",
-            "codedGameState": "F",
-            "detailedState": "Final",
-            "startTimeTBD": false,
-            "statusCode": "F"
-          },
-          "teams": {
-            "away": {
-              "isWinner": false,
-              "leagueRecord": {
-                "losses": 1,
-                "pct": ".750",
-                "ties": 0,
-                "wins": 3
-              },
-              "probablePitcher": {
-                "fullName": "Dustin May",
-                "id": 669160,
-                "link": "/api/v1/people/669160",
-                "nameSlug": "dustin-may-669160"
-              },
-              "score": 3,
-              "seriesNumber": 1,
-              "splitSquad": false,
-              "team": {
-                "id": 158,
-                "link": "/api/v1/teams/158",
-                "name": "Milwaukee Brewers"
-              }
-            },
-            "home": {
-              "isWinner": true,
-              "leagueRecord": {
-                "losses": 3,
-                "pct": ".250",
-                "ties": 0,
-                "wins": 1
-              },
-              "probablePitcher": {
-                "fullName": "Griffin Jax",
-                "id": 643377,
-                "link": "/api/v1/people/643377",
-                "nameSlug": "griffin-jax-643377"
-              },
-              "score": 4,
-              "seriesNumber": 1,
-              "splitSquad": false,
-              "team": {
-                "id": 139,
-                "link": "/api/v1/teams/139",
-                "name": "Tampa Bay Rays"
-              }
-            }
-          },
-          "tiebreaker": "N",
-          "venue": {
-            "active": true,
-            "id": 12,
-            "link": "/api/v1/venues/12",
-            "name": "Tropicana Field",
-            "season": "2026"
-          }
-        }
-      ],
-      "totalEvents": 0,
-      "totalGames": 1,
-      "totalGamesInProgress": 0,
-      "totalItems": 1
-    },
-    {
       "date": "2026-10-28",
       "events": [],
       "games": [
@@ -211,7 +107,7 @@
     }
   ],
   "totalEvents": 0,
-  "totalGames": 2,
+  "totalGames": 1,
   "totalGamesInProgress": 0,
-  "totalItems": 2
+  "totalItems": 1
 }
